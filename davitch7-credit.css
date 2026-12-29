@@ -1,0 +1,6 @@
+body footer a.d7-mark.d7-mark{display:inline-flex;position:relative;flex:none;align-items:center;justify-content:center;vertical-align:middle;min-height:44px;width:max-content;padding:0 5px;margin:0;gap:7px;color:inherit;background:none;border:0;box-shadow:none;text-transform:none;text-decoration:none;font:600 12px/1.2 Consolas,monospace;letter-spacing:0;white-space:nowrap;opacity:1;transform:none}
+body footer a.d7-mark:before,body footer a.d7-mark:after{display:none}
+body footer a.d7-mark svg{display:block;position:static;width:20px;height:20px;stroke:none;fill:currentColor;transform:none}
+body footer a.d7-mark:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){.d7-mark:is(:hover,:focus-visible) .d7-eye{transform-box:fill-box;transform-origin:center;animation:d7wink .42s ease}@keyframes d7wink{40%,65%{transform:scaleY(.18)}}}
+body footer a.d7-mark.d7-mark{margin:auto;display:flex}body footer a.d7-mark.d7-mark{color:#9eafff}html{overflow-x:clip}
